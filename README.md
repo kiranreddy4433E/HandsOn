@@ -1,5 +1,3 @@
-
-```markdown
 # New Life Hospital — Membership Management System
 
 A layered web application built with **ASP.NET Core MVC**, **C#**, **Entity Framework Core**, and **SQL Server** to streamline patient membership lifecycle operations—covering registration, cancellation, and contact email updates. Designed for hospitals, outpatient clinics, and recurring service businesses looking to manage memberships through a clean, maintainable architecture.
@@ -70,9 +68,7 @@ HandsOn/
     │   └── Shared/
     │       └── _Layout.cshtml                      # Shared application layout
     └── wwwroot/                                    # Static assets (CSS, JS, libraries)
-
 ```
-
 ---
 
 ## 🚀 Getting Started
